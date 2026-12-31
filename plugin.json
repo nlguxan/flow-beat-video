@@ -1,0 +1,12 @@
+{
+  "name": "flow-beat-video",
+  "displayName": "AI 节拍多态视频工作流",
+  "description": "结合 Google Flow（Nano Banana 3、Veo 3.1 Lite、Omni 1.2 Flash）与本地 SAM 2.1、OpenCV、librosa、FFmpeg 的同机位多态分区卡点 AI 视频工作流，内置性价比优先与质量优先双模式。",
+  "version": "1.0.0",
+  "disabled": true,
+  "suggestedPrompts": [
+    "用节拍多态视频工作流策划一条城市夜景亮灯短片，先跑 1 个测试镜头",
+    "用质量优先模式做一个古建筑四季流转卡点视频",
+    "用性价比优先模式做一个机甲从灰模到充能点亮的卡点短片"
+  ]
+}
